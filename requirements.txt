@@ -1,0 +1,12 @@
+
+# Install with: pip install -r requirements.txt
+
+# Database
+pymysql
+
+# Excel export
+openpyxl
+
+# PDF export  
+reportlab
+
